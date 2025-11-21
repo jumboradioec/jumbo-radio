@@ -42,11 +42,11 @@ export default function FloatingParticles() {
         this.maxLife = Math.random() * 300 + 200;
         this.life = this.maxLife;
 
-        // Random color between purple and cyan
+        // Random color between magenta and purple
         const colors = [
-          "rgba(147, 51, 234", // Purple
-          "rgba(34, 211, 238", // Cyan
-          "rgba(168, 85, 247", // Lighter purple
+          "rgba(219, 39, 119", // Magenta
+          "rgba(168, 85, 247", // Purple
+          "rgba(236, 72, 153", // Pink
         ];
         this.color = colors[Math.floor(Math.random() * colors.length)];
       }
