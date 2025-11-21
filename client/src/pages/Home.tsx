@@ -2,6 +2,8 @@ import { useState } from "react";
 import Header from "@/components/Header";
 import Player from "@/components/Player";
 import GenreCard from "@/components/GenreCard";
+import EffectsControl from "@/components/EffectsControl";
+import FloatingParticles from "@/components/FloatingParticles";
 import {
   Music,
   Zap,
@@ -70,7 +72,8 @@ export default function Home() {
   const [selectedGenre, setSelectedGenre] = useState("Dance");
 
   return (
-    <div className="min-h-screen bg-background text-foreground">
+    <div className="min-h-screen bg-background text-foreground relative">
+      <FloatingParticles />
       <Header />
 
       {/* Hero Section */}
@@ -208,6 +211,9 @@ export default function Home() {
 
       {/* Player */}
       <Player currentGenre={selectedGenre} />
+
+      {/* Effects Control */}
+      <EffectsControl />
 
       {/* Spacing for fixed player */}
       <div className="h-24" />

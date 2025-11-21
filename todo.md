@@ -35,3 +35,15 @@
 - [x] Agregar efectos de partículas/luces
 - [x] Implementar animaciones en scroll
 - [x] Mejorar efectos de hover en componentes
+
+
+## Versión Alternativa (Azul-Turquesa y Púrpura)
+
+- [x] Actualizar paleta de colores a azul-turquesa y púrpura
+- [x] Crear componente de sliders interactivos
+- [x] Implementar control de brillo y saturación
+- [x] Agregar control de velocidad de animaciones
+- [x] Crear efectos de partículas flotantes
+- [x] Implementar efectos de neón en elementos
+- [x] Agregar interactividad con movimiento del mouse
+- [x] Optimizar y revisar la versión alternativa
