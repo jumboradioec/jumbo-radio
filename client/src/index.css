@@ -43,15 +43,15 @@
 }
 
 :root {
-  --primary: var(--color-blue-700);
-  --primary-foreground: var(--color-blue-50);
-  --sidebar-primary: var(--color-blue-600);
-  --sidebar-primary-foreground: var(--color-blue-50);
-  --chart-1: var(--color-blue-300);
-  --chart-2: var(--color-blue-500);
-  --chart-3: var(--color-blue-600);
-  --chart-4: var(--color-blue-700);
-  --chart-5: var(--color-blue-800);
+  --primary: oklch(0.65 0.22 39);
+  --primary-foreground: oklch(0.98 0.01 39);
+  --sidebar-primary: oklch(0.6 0.2 39);
+  --sidebar-primary-foreground: oklch(0.98 0.01 39);
+  --chart-1: oklch(0.7 0.25 39);
+  --chart-2: oklch(0.65 0.22 39);
+  --chart-3: oklch(0.6 0.2 39);
+  --chart-4: oklch(0.55 0.18 39);
+  --chart-5: oklch(0.5 0.16 39);
   --radius: 0.65rem;
   --background: oklch(1 0 0);
   --foreground: oklch(0.235 0.015 65);
@@ -79,32 +79,32 @@
 }
 
 .dark {
-  --primary: var(--color-blue-700);
-  --primary-foreground: var(--color-blue-50);
-  --sidebar-primary: var(--color-blue-500);
-  --sidebar-primary-foreground: var(--color-blue-50);
-  --background: oklch(0.141 0.005 285.823);
-  --foreground: oklch(0.85 0.005 65);
-  --card: oklch(0.21 0.006 285.885);
-  --card-foreground: oklch(0.85 0.005 65);
-  --popover: oklch(0.21 0.006 285.885);
-  --popover-foreground: oklch(0.85 0.005 65);
-  --secondary: oklch(0.24 0.006 286.033);
-  --secondary-foreground: oklch(0.7 0.005 65);
-  --muted: oklch(0.274 0.006 286.033);
-  --muted-foreground: oklch(0.705 0.015 286.067);
-  --accent: oklch(0.274 0.006 286.033);
-  --accent-foreground:  oklch(0.92 0.005 65);
+  --primary: oklch(0.7 0.25 39);
+  --primary-foreground: oklch(0.98 0.01 39);
+  --sidebar-primary: oklch(0.65 0.22 39);
+  --sidebar-primary-foreground: oklch(0.98 0.01 39);
+  --background: oklch(0.12 0.008 280);
+  --foreground: oklch(0.92 0.008 65);
+  --card: oklch(0.18 0.01 280);
+  --card-foreground: oklch(0.92 0.008 65);
+  --popover: oklch(0.18 0.01 280);
+  --popover-foreground: oklch(0.92 0.008 65);
+  --secondary: oklch(0.22 0.01 280);
+  --secondary-foreground: oklch(0.85 0.008 65);
+  --muted: oklch(0.28 0.008 280);
+  --muted-foreground: oklch(0.75 0.01 280);
+  --accent: oklch(0.7 0.25 39);
+  --accent-foreground: oklch(0.12 0.008 280);
   --destructive: oklch(0.704 0.191 22.216);
   --destructive-foreground: oklch(0.985 0 0);
   --border: oklch(1 0 0 / 10%);
   --input: oklch(1 0 0 / 15%);
   --ring: oklch(0.488 0.243 264.376);
-  --chart-1: var(--color-blue-300);
-  --chart-2: var(--color-blue-500);
-  --chart-3: var(--color-blue-600);
-  --chart-4: var(--color-blue-700);
-  --chart-5: var(--color-blue-800);
+  --chart-1: oklch(0.75 0.28 39);
+  --chart-2: oklch(0.7 0.25 39);
+  --chart-3: oklch(0.65 0.22 39);
+  --chart-4: oklch(0.6 0.2 39);
+  --chart-5: oklch(0.55 0.18 39);
   --sidebar: oklch(0.21 0.006 285.885);
   --sidebar-foreground: oklch(0.85 0.005 65);
   --sidebar-accent: oklch(0.274 0.006 286.033);
@@ -119,6 +119,12 @@
   }
   body {
     @apply bg-background text-foreground;
+    font-family: 'Poppins', sans-serif;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 700;
+    letter-spacing: 0.05em;
   }
   button:not(:disabled),
   [role="button"]:not([aria-disabled="true"]),
@@ -175,3 +181,45 @@
     }
   }
 }
+  .vintage-glow {
+    text-shadow: 0 0 10px rgba(255, 140, 0, 0.5), 0 0 20px rgba(255, 140, 0, 0.3);
+  }
+
+  .genre-card {
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .genre-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 140, 0, 0.2), transparent);
+    transition: left 0.5s ease;
+  }
+
+  .genre-card:hover::before {
+    left: 100%;
+  }
+
+  .genre-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(255, 140, 0, 0.3);
+  }
+
+  .pulse-glow {
+    animation: pulse-glow 2s ease-in-out infinite;
+  }
+
+  @keyframes pulse-glow {
+    0%, 100% {
+      box-shadow: 0 0 10px rgba(255, 140, 0, 0.3);
+    }
+    50% {
+      box-shadow: 0 0 20px rgba(255, 140, 0, 0.6);
+    }
+  }
