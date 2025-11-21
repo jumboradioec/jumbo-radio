@@ -24,3 +24,14 @@
 8. Salsa
 9. Romance
 10. Spain
+
+
+## Mejoras Solicitadas
+
+- [x] Integrar logo de JUMBO RADIO en el sitio web
+- [x] Agregar animaciones de ondas de radio
+- [x] Implementar efectos de brillo y resplandor mejorados
+- [x] Crear transiciones más dinámicas
+- [x] Agregar efectos de partículas/luces
+- [x] Implementar animaciones en scroll
+- [x] Mejorar efectos de hover en componentes
